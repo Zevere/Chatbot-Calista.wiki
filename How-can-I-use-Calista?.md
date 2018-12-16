@@ -1,0 +1,1 @@
+_Currently, Calista is in development and is not on the Slack app directory. You may however clone the repository and create your own Slack app in a development workspace._
